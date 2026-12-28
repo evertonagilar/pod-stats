@@ -54,3 +54,7 @@ Copyright 2024 - Everton de Vargas Agilar
 
 
 
+
+### Licença
+
+Este projeto está licenciado sob a licença [MIT](LICENSE).
